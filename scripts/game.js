@@ -289,6 +289,7 @@ const finishedGame = () => {
         //reset state variables
         matchedPairs = 0;
         guesses = 0;
+        guessesDisplay.innerHTML = "Number of guesses: 0"
         firstCard = null;
         secondCard = null;
         boardLocked = false;
